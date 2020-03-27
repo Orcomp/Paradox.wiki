@@ -1,0 +1,8 @@
+Discuss various topics on communication
+
+* Define:
+** CLEAR Goals
+** CLEAR Problems
+** CLEAR Roles (One responsability)
+** CLEAR Plan
+** CLEAR Requirements
