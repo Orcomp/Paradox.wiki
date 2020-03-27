@@ -17,3 +17,19 @@
 ** Feedback. Immediate feedback
 ** Have a deadline.
 * https://www.linkedin.com/pulse/learning-learn-ben-vautier/[Learning How to learn...]
+* https://www.youtube.com/watch?v=V3mgWT984xQ[How to Study smart not hard]
+** Chunk work up
+** 20% read - 80% revise
+** spaced repetition
+** Make notes
+** Study like a teacher (What is really important to impart)
+** SQR3
+*** Survey the book
+*** Question
+*** Read
+*** Recite
+*** Review
+** Mnemonics
+** Place
+** Time Table (Planning)
+** Sleep
