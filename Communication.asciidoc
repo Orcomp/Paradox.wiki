@@ -7,6 +7,17 @@ Discuss various topics on communication
 ** CLEAR Plan
 ** CLEAR Requirements
 
+== Discussions
+
+In every discussion with someone. If you want to communicate some important information, make sure you:
+
+* Clearly spell out the goal or aim of the conversation
+* Clearly spell out where you stand with respect to the objective
+* Make known your assumptions
+* What you see the problem or issue to be with respect to the goal and the reason we are having the discussion in the first place
+* Work out the best plan and actions to reach the goal. What actions / decisions need to be taken.
+* Having an agenda is not good enough
+
 == Videos
 
 * https://www.youtube.com/watch?v=HAnw168huqA[Think Fast, Talk Smart: Communication Techniques] (Worth listening to again)
