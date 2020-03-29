@@ -30,5 +30,5 @@ Other concepts that go hand in hand are:
 
 == Quotes
 
-[Quote, Unknown]
+[quote, Unknown]
 "Love is verb, not a feeling"
