@@ -1,0 +1,12 @@
+== Why AsciiDoc? Isn't Markdown good enough?
+
+
+== Useful Links
+
+Here are some resources on how to use AsciiDoc effectively
+
+- https://asciidoctor.org/docs/user-manual/[Manual]
+- https://www.vogella.com/tutorials/AsciiDoc/article.html[For Documentation]
+- https://antora.org/[Anotora]
+
+Host on Netlify
