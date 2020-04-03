@@ -1,14 +1,11 @@
 
-Read, Read, Read (Warren Buffet) => Learning
-
-Location, Location, Location () => Property
-
-Listen, Listen, Listen (Jack Walsh) => Leadership
-
-Niche, Nice, Niche => Target Market
-
-Butter, Butter, Butter => French cuisine
+* Read, Read, Read (Warren Buffet) => Learning
+* Location, Location, Location () => Property
+* Listen, Listen, Listen (Jack Walsh) => Leadership
+* Niche, Nice, Niche => Target Market
+* Butter, Butter, Butter => French cuisine
+* Safety, Safety, Safety
 
 Underlying pattern:
 
-Focus, Focus, Focus => Achievement
+* Focus, Focus, Focus => Achievement
