@@ -5,6 +5,7 @@
 * Niche, Nice, Niche => Target Market
 * Butter, Butter, Butter => French cuisine
 * Safety, Safety, Safety
+* Speed, Speed, Speed
 
 Underlying pattern:
 
