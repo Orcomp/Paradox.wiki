@@ -15,7 +15,7 @@ Somethings make you loose your focus. Always ask yourself "Why am I doing this i
 
 Laser focus is concentrating (or paying attention) to one thing and one thing only, yet not loosing sight of the big picture.
 
-Laser focus is just as much knowing what to focus on as well as knowing what to ignore
+Laser focus is just as much knowing what to focus on as well as *knowing what to ignore*.
 
 * https://www.youtube.com/watch?v=TCERYy48LOk[How To Stay Focused]
 ** If you can't focus you can't be productive.
@@ -32,6 +32,17 @@ Focus is a muscle that needs exercising. Unfortunately we train our focus to be 
 Everything, nowadays, is designed to keep us distracted. We have forgotten how to exercise focus.
 
 Focus on spending 30 mins everyday reading a book before reaching for your mobile phone or starting up your computer
+
+== Introduction
+
+The following video from Dr Alan Barnard is worth watching. He identifies "attention" as the biggest constraint or bottleneck, which is the same as focus.
+
+He shares a lot of gems that are the summary of some serious thoughtfulness
+
+https://www.youtube.com/watch?v=gbdSKnoyjdA[Worth watching several times]
+
+[quote, Dr Alan Barnard]
+"Stop doing those things that don't matter a lot ... and that is really hard"
 
 == Links
 
