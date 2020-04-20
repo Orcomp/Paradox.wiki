@@ -9,3 +9,5 @@ This page is dedicated to common sense sayings so I won't forget them:
 
 
 (Principles to live by)
+
+* The power of one
