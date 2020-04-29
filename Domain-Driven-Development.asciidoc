@@ -17,3 +17,11 @@
 == C# 8 .NET core 3
 
 https://www.amazon.com.au/8-0-NET-Core-3-0-Cross-Platform-ebook/dp/B07YLXFGBS/ref=sr_1_8?keywords=C%23&qid=1587707138&sr=8-8[Get this book] to learn all the new features
+
+== Misc
+
+* Services -> Coordination
+* Domain Objects -> Logic
+* Plain old objects -> Data
+* UI Context -> UI state
+* Factories?
