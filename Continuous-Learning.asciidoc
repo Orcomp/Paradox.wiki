@@ -1,6 +1,7 @@
 = DDD
 
 * https://youtu.be/lZYo2lKacYo[Storytelling]
+* https://github.com/kgrzybek/modular-monolith-with-ddd
 
 = Linear Algebra
 
