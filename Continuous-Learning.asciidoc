@@ -11,3 +11,7 @@
 * Canonical form
 * SVD
 * Eigen Decomposition
+
+= Logical Thinking Process
+
+* http://logicalthinkingprocess.com/
