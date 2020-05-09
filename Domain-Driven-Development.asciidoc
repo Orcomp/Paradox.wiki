@@ -4,6 +4,11 @@
 * https://github.com/kgrzybek/refactoring-from-anemic-to-rich-domain-model-example
 * https://www.kamilgrzybek.com/programming-and-design-resources/
 
+== Storytelling
+
+* https://www.domainstorytelling.org/
+* https://leanpub.com/domainstorytelling
+
 == OOP summary
 
 * https://softwareengineering.stackexchange.com/questions/218011/how-accurate-is-business-logic-should-be-in-a-service-not-in-a-model[Business Logic and service]
