@@ -8,9 +8,14 @@
 * https://www.youtube.com/watch?v=YrHlHbtiSM0
 
 * State Space
+** This is important because it builds an input-output representation of a system in terms of Linear Algebra.
+** i.e. it models real systems in terms of matrices
 * Canonical form
 * SVD
 * Eigen Decomposition
+
+* https://www.youtube.com/watch?v=ggWYkes-n6E[Big Picture of Linear Algebra]
+* https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab[Essence of Linear Algebra by 3blue1brown]
 
 = Logical Thinking Process
 
