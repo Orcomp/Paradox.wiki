@@ -26,7 +26,8 @@ Other concepts that go hand in hand are:
 
 == Videos
 
-- https://www.youtube.com/watch?v=Unzc731iCUY[How to speak by Patrick Winston]
+* https://www.youtube.com/watch?v=Unzc731iCUY[How to speak by Patrick Winston]
+* https://www.coursera.org/learn/learning-how-to-learn[Learning how to learn course]
 
 == Books
 
