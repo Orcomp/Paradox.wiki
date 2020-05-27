@@ -23,6 +23,6 @@
 
 = Feedback Control
 
-* State Space
+* https://en.wikipedia.org/wiki/State-space_representation[State Space]
 * https://en.wikipedia.org/wiki/Controllability[Controllability]
 * https://en.wikipedia.org/wiki/Observability[Observability]
