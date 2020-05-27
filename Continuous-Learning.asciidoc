@@ -20,3 +20,9 @@
 = Logical Thinking Process
 
 * http://logicalthinkingprocess.com/
+
+= Feedback Control
+
+* State Space
+* https://en.wikipedia.org/wiki/Controllability[Controllability]
+* https://en.wikipedia.org/wiki/Observability[Observability]
