@@ -1,0 +1,12 @@
+* https://www.electronjs.org/apps/trilium-notes
+* https://twinkle.app/intro.html
+* https://github.com/tamlok/vnote (Looks really interesting)
+* https://www.qownnotes.org/
+
+== Vim
+
+* https://github.com/ratfactor/vviki/
+
+== Reading
+
+* https://getpolarized.io/ (Looks great at managing PDFs and websites)
