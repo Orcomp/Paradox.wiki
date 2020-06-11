@@ -16,7 +16,7 @@
 
 * https://www.youtube.com/watch?v=ggWYkes-n6E[Big Picture of Linear Algebra]
 * https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab[Essence of Linear Algebra by 3blue1brown]
-* http://linear.axler.net/LADRvideos.html[Great course by Sheldon Axler]
+* http://linear.axler.net/LADRvideos.html[Great course by Sheldon Axler with videos]
 * ZachStar's vidoes on matrices are very good
 ** https://www.youtube.com/watch?v=rowWM-MijXU[Applications of Matrices]
 ** https://www.youtube.com/watch?v=i8FukKfMKCI[Eigenvectors and Eigenvalues]
