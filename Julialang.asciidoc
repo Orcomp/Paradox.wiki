@@ -12,7 +12,7 @@ Setting up julia is a lot harder than I first thought
 ** https://github.com/queryverse/VegaLite.jl[VegaLite]
 ** https://github.com/queryverse/DataVoyager.jl[DataVoyager.jl]: which uses https://github.com/vega/voyager[Voyager]
 ** https://github.com/queryverse/ElectronDisplay.jl[ElectronDisplay]: Really nice to keep all your plots in one place and visualise tables. (See https://www.queryverse.org/2019/02/13/electrondisplay/[announcement] for quick start guide)
-
+* https://github.com/fonsp/Pluto.jl[Pluto]
 
 == Plotting
 
