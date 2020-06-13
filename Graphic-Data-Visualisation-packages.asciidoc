@@ -1,0 +1,32 @@
+
+Good list of: https://www.researchgate.net/post/What_are_the_best_softwares_to_make_a_plot_for_publications
+
+== Javascript
+
+* https://docs.bokeh.org/en/latest/docs/gallery.html[bokeh]: Looks really impressive
+* https://echarts.apache.org/en/index.html[echarts]
+
+== Standalone
+
+* https://www.goldensoftware.com/products/grapher[Grapher]
+* http://plplot.sourceforge.net/[PLplot]
+* http://scidavis.sourceforge.net/index.html[SciDAVis]
+* http://www.ezlsoftware.com/[EZL]: Good price
+* https://www.graphpad.com/scientific-software/prism/[Prism]
+* https://www.dplot.com/features.htm[DPlot]
+* https://www.originlab.com/index.aspx?[OriginLab]
+
+=== Free
+
+* https://gephi.org/[Gephi]
+* https://visualstudiomagazine.com/articles/2019/10/14/sanddance.aspx[SandDance]
+* https://root.cern.ch/[Root]
+* https://veusz.github.io/[Veusz]: Looks good
+
+=== Not sure
+
+* https://www.paraview.org/[ParaView]
+* https://www.tecplot.com/[tecplot]
+* https://asymptote.sourceforge.io/[Asymptote]
+* https://mindthegraph.com/[Mind the Graph]: Infographics
+* http://glx.sourceforge.net/index.html[GLE]
