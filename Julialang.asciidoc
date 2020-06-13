@@ -1,0 +1,14 @@
+Setting up julia is a lot harder than I first thought
+
+- Juno is a dog, super slow. Go straight to VSCode with Julia extension
+
+- Building packages is slow when run for the first time
+- Creating the first plot is slow as well.
+
+== Libs worth investing time in
+
+* https://www.queryverse.org/[query verse]: Great packages that combines really useful data visualisation and anlaysis
+** https://github.com/queryverse/Query.jl[Query]: Based on LINQ
+** VegaLite
+** Voyager
+** https://github.com/queryverse/ElectronDisplay.jl[ElectronDisplay]: Really nice to keep all your plots in one place and visualise tables
