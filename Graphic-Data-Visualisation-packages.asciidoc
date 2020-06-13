@@ -5,6 +5,7 @@ Good list of: https://www.researchgate.net/post/What_are_the_best_softwares_to_m
 
 * https://docs.bokeh.org/en/latest/docs/gallery.html[bokeh]: Looks really impressive
 * https://echarts.apache.org/en/index.html[echarts]
+* https://vega.github.io/[Vega and VegaLite]
 
 == Standalone
 
