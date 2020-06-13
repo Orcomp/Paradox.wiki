@@ -17,5 +17,6 @@ Setting up julia is a lot harder than I first thought
 == Plotting
 
 * https://docs.juliaplots.org/latest/backends/[Plots]
+* https://github.com/JuliaPlots[JuliaPlots]
 * VegaLite
 * https://github.com/JuliaPlots/Makie.jl[Makie]
