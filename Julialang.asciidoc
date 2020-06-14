@@ -5,6 +5,8 @@ Setting up julia is a lot harder than I first thought
 - Building packages is slow when run for the first time
 - Creating the first plot is slow as well.
 
+- https://juliahub.com/ui/Home
+
 == Libs worth investing time in
 
 * https://www.queryverse.org/[query verse]: Great packages that combines really useful data visualisation and anlaysis
