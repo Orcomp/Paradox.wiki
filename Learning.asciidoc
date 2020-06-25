@@ -17,6 +17,7 @@
 ** Feedback. Immediate feedback
 ** Have a deadline.
 * https://www.linkedin.com/pulse/learning-learn-ben-vautier/[Learning How to learn...]
+* https://hbr.org/1991/05/teaching-smart-people-how-to-learn[Teaching Smart People How to Learn by Chris Argyris]
 * https://www.youtube.com/watch?v=V3mgWT984xQ[How to Study smart not hard]
 ** Chunk work up
 ** 20% read - 80% revise
